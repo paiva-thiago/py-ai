@@ -1,0 +1,6 @@
+{
+    "project": "LaboratorioPython",
+    "python_version": "3.14.7",
+    "virtual_environment": true,
+    "libraries": ["requests", "pandas"]
+}
