@@ -22,6 +22,13 @@ print(df.head(2))
 #     Returns the first n rows (default n=5).
 #     Useful for a quick peek at large tables without loading everything into view.
 
+# 2.1. Last 2 rows
+print("\n=== Last 2 rows ===")
+print(df.tail(4))
+#    Returns the last n rows (default n=5).
+#    Useful for quickly checking the end of a DataFrame.
+
+
 print("\n=== Summary statistics ===")
 print(df.describe())
 
