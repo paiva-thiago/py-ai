@@ -121,12 +121,19 @@ df["age_next_year"] = df["age"] + 1
 #   New columns can be created by performing operations on existing columns.
 
 # 7. Group and aggregate
-print("\n=== Average salary by city ===")
-print(df.groupby("city")["salary"].mean())
+print("\n=== Average salary by city - Descending ===")
+print(df.groupby("city")["salary"].mean().sort_values(ascending=False))
 #    Group by a column and apply an aggregation function (like mean, sum, count)
 #  to another column.
+
+print("\n=== Average salary by city - Sorted by city name ===")
+print(df.groupby("city")["salary"].mean().sort_index())
+
 
 # 8. Sort
 print("\n=== Sorted by salary (descending) ===")
 print(df.sort_values("salary", ascending=False))
+
+print("\n=== Sorted by name (ascending) ===")
+print(df.sort_values("name", ascending=True))
 #    Sort the DataFrame by one or more columns, either ascending or descending.
